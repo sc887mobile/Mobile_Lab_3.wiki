@@ -10,7 +10,7 @@ If you click speak button in bottom, It will let you speak the sentence what you
 ![img2](https://github.com/sc887mobile/Mobile_Lab_3/blob/master/wiki%20attachments/Screenshot_20171213-180927.png)
 
 
-After speak, you can see english and translated Korean both in screen.
+After speak, you can see english and translated Korean both in screen. This translation is working by google cloud platform Translation API.
 ![img3](https://github.com/sc887mobile/Mobile_Lab_3/blob/master/wiki%20attachments/Screenshot_20171213-180923.png)
 
 
